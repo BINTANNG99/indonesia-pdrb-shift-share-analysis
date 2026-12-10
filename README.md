@@ -117,3 +117,9 @@ File data lokal dan output tabular tidak disimpan dalam repository ini. Keduanya
 [3] E. S. Dunn, Jr., “A statistical and analytical technique for regional analysis,” *Papers in Regional Science*, vol. 6, no. 1, pp. 97–112, Jan. 1960, doi: 10.1111/j.1435-5597.1960.tb01705.x. [Online]. Available: https://doi.org/10.1111/j.1435-5597.1960.tb01705.x.
 
 [4] pandas development team, “pandas.api.typing.DataFrameGroupBy.pct_change,” *pandas 3.0.3 documentation*. [Online]. Available: https://pandas.pydata.org/docs/reference/api/pandas.api.typing.DataFrameGroupBy.pct_change.html. [Accessed: Sep. 8, 2026].
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/shift-share-indonesia`](https://github.com/BINTANNG99/indonesia-pdrb-shift-share-analysis/tree/merged/shift-share-indonesia), formerly `BINTANNG99/shift-share-indonesia`
